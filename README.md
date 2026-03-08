@@ -41,3 +41,7 @@ Predicting credit default risk using gradient boosting with comprehensive featur
 - Explainable predictions (SHAP)
 - Audit trail logging
 - Fair lending checks (disparate impact)
+# Additional Documentation
+
+## Installation & Setup
+see README
